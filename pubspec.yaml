@@ -1,0 +1,29 @@
+name: gestionpro
+description: Application de gestion Maquis/Bar et Dépôt
+publish_to: 'none' # car c’est un projet privé
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Dépendances pour l'application
+  shared_preferences: ^2.1.1  # pour sauvegarder les ventes et stock
+  cupertino_icons: ^1.0.5     # icônes iOS
+  flutter_svg: ^2.0.6         # si tu veux utiliser des SVG pour des icônes ou illustrations
+  provider: ^6.0.7            # utile si tu veux gérer l’état global plus tard (optionnel)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1       # bonnes pratiques de code
+
+flutter:
+  uses-material-design: true
+
+  # Assets (images, logos, etc.)
+  assets:
+    - assets/images/          
